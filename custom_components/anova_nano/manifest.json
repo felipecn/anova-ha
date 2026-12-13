@@ -1,0 +1,18 @@
+{
+  "domain": "anova_nano",
+  "name": "Anova Nano",
+  "bluetooth": [
+    {
+      "service_uuid": "0e140000-0af1-4582-a242-773e63054c68"
+    }
+  ],
+  "codeowners": ["@felipecn"],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "documentation": "https://github.com/felipecn/anova-ha",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/felipecn/anova-ha/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

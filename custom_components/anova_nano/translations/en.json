@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enter the Bluetooth address of your Anova Nano. The cooker must be powered on and must not be connected to the Anova app. Devices advertising the service UUID {service_uuid} are also discovered automatically.",
+        "data": {
+          "address": "Bluetooth address"
+        }
+      },
+      "discovery_confirm": {
+        "description": "Do you want to set up {name} ({address})? Make sure the Anova app is disconnected from the cooker."
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid Bluetooth address. Use a MAC address (AA:BB:CC:DD:EE:FF) or a CoreBluetooth UUID."
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_temp": { "name": "Water temperature" },
+      "target_temp": { "name": "Target temperature" },
+      "timer": { "name": "Cook timer remaining" },
+      "motor_speed": { "name": "Motor speed" },
+      "heater_temp": { "name": "Heater temperature" },
+      "triac_temp": { "name": "Triac temperature" },
+      "firmware": { "name": "Firmware version" }
+    },
+    "binary_sensor": {
+      "running": { "name": "Running" },
+      "water_low": { "name": "Water low" },
+      "water_leak": { "name": "Water leak" },
+      "motor_stuck": { "name": "Motor stuck" },
+      "heater_over_temp": { "name": "Heater over temperature" },
+      "triac_over_temp": { "name": "Triac over temperature" }
+    },
+    "number": {
+      "cook_timer": { "name": "Cook timer" }
+    }
+  }
+}
